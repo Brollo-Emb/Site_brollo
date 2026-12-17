@@ -1611,7 +1611,7 @@ PAGES.sustentabilidade = function(){
               '<h3>Selo FSC®</h3>'+
 
               '<p class="small">'+
-                'O selo FSC® é uma certificação que garante que produtos de madeira e papel sejam originários de florestas manejadas de forma responsável e sustentável.'+
+                'O selo FSC® MIX indica que os produtos são fabricados com materiais certificados pelo FSC®, materiais reciclados e/ou outros materiais de fontes controladas.'+
               '</p>'+
 
               '<p class="cod">FSC® C108985</p>'+
